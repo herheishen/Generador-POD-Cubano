@@ -1,0 +1,5 @@
+{
+  "name": "Cuban POD Generator",
+  "description": "A specialized marketing and design generator for Cuban-themed Print-on-Demand products using Google Gemini.",
+  "requestFramePermissions": []
+}
